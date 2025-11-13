@@ -1,65 +1,52 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Pricing | PRICING</title>
-    <!--Ion Icons-->
-    <link href="https://unpkg.com/ionicons@4.5.10-0/dist/css/ionicons.min.css" rel="stylesheet">
-    <!--Google Fonts-->
-    <link href="https://fonts.googleapis.com/css?family=Nunito&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Aldrich&display=swap" rel="stylesheet">
-    <!--Our own stylesheet-->
-    <link rel="stylesheet" href="styles.css">
-    <style>
-        .hero{
-    width: 100%;
-    height: 80vh;
-    background: linear-gradient(135deg, rgba(15, 216, 76, 0.9) 0%, rgba(72,56,149,0.8) 100%), url("images/header-bg2.jpg") center no-repeat fixed;
-    background-size: cover;
-    position: relative;
-}
+    <meta name="description" content="Nature Tours membership pricing - First month free! Affordable fitness and adventure activity plans starting at $200/month.">
+    <meta name="keywords" content="pricing, membership, fitness plans, nature tours, outdoor activities">
+    <title>Nature Tours | Pricing - Membership Plans</title>
 
-footer{
-    padding: 2.5rem 0;
-    background-color: #d7d4ed;
-    text-align: center;
-    color: rgba(0,0,0,.7);
-    position: relative;
-    bottom: -100px;
-}
-    </style>
+    <!-- Ion Icons -->
+    <link href="https://unpkg.com/ionicons@4.5.10-0/dist/css/ionicons.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700&family=Aldrich&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-    <header>
-
+    <!-- Header & Navigation -->
+    <header id="header">
         <div class="container">
-            <nav>
+            <nav role="navigation" aria-label="Main navigation">
                 <div class="nav-brand">
-                    <a href="index.html">
-                        <img src="images/logo.jpg" alt="" height="50">
+                    <a href="index.html" aria-label="Nature Tours Home">
+                        <span>NATURE TOURS</span>
                     </a>
                 </div>
 
-                <div class="menu-icons open">
-                    <i class="icon ion-md-menu"></i>
-                </div>
+                <button class="menu-icons open" aria-label="Open navigation menu" aria-expanded="false">
+                    <i class="icon ion-md-menu" aria-hidden="true"></i>
+                </button>
 
                 <ul class="nav-list">
-                    <div class="menu-icons close">
-                        <i class="icon ion-md-close"></i>
-                    </div>
+                    <button class="menu-icons close" aria-label="Close navigation menu">
+                        <i class="icon ion-md-close" aria-hidden="true"></i>
+                    </button>
+
                     <li class="nav-item">
-                        <a href="index.html" class="nav-link current">Home</a>
+                        <a href="index.html" class="nav-link">Home</a>
                     </li>
                     <li class="nav-item">
                         <a href="destination.html" class="nav-link">Destinations</a>
                     </li>
                     <li class="nav-item">
-                        <a href="pricing.html" class="nav-link">Pricing</a>
+                        <a href="pricing.html" class="nav-link current" aria-current="page">Pricing</a>
                     </li>
                     <li class="nav-item">
                         <a href="booking.html" class="nav-link">Booking</a>
@@ -72,26 +59,187 @@ footer{
         </div>
     </header>
 
+    <!-- Main Content -->
     <main>
-        <section class="hero">
+        <!-- Hero Section -->
+        <section class="hero" aria-label="Pricing section">
             <div class="container">
                 <div class="main-message">
-                    <h1>First month is free!</h1>
+                    <h3>Affordable</h3>
+                    <h1>Membership Plans</h1>
                     <p>
-                        Starting price $200 then coming months there will be a discount
+                        First month is absolutely FREE! Join today and start your fitness adventure.
                     </p>
-
                 </div>
             </div>
         </section>
 
-        </main>
+        <!-- Pricing Cards Section -->
+        <section class="section" aria-label="Membership plans">
+            <div class="container">
+                <div class="title-heading">
+                    <h3>Choose Your Plan</h3>
+                    <h2>Simple, Transparent Pricing</h2>
+                    <p>No hidden fees. Cancel anytime. Start with your first month free!</p>
+                </div>
 
-        <footer>
-            <p>&copy; 2020 Outdoors. All rights reserved.</p>
-        </footer>
+                <div class="pricing-cards">
+                    <!-- Trial Plan -->
+                    <article class="pricing-card">
+                        <i class="icon ion-md-star" style="font-size: 5rem; color: var(--color-accent); margin-bottom: var(--spacing-md);"></i>
+                        <h2>Trial Month</h2>
+                        <div class="price">
+                            FREE<span>/month</span>
+                        </div>
+                        <p style="margin: var(--spacing-md) 0;">Perfect for getting started</p>
+                        <ul>
+                            <li>✓ Access to all basic activities</li>
+                            <li>✓ Hiking & Nature trails</li>
+                            <li>✓ Star gazing sessions</li>
+                            <li>✓ Sports facilities access</li>
+                            <li>✓ Group fitness classes</li>
+                            <li>✓ No credit card required</li>
+                        </ul>
+                        <a href="booking.html" class="btn" style="margin-top: var(--spacing-md);">Start Free Trial</a>
+                    </article>
 
-    
-    <script type="text/javascript" src="scripts.js"></script>
+                    <!-- Monthly Plan (Featured) -->
+                    <article class="pricing-card featured">
+                        <i class="icon ion-md-flame" style="font-size: 5rem; color: var(--color-light); margin-bottom: var(--spacing-md);"></i>
+                        <h2>Monthly Member</h2>
+                        <div class="price">
+                            $200<span>/month</span>
+                        </div>
+                        <p style="margin: var(--spacing-md) 0;">Most popular choice</p>
+                        <ul style="color: var(--color-light);">
+                            <li>✓ Everything in Trial</li>
+                            <li>✓ Extreme adventures (skydiving, ziplining)</li>
+                            <li>✓ Bungee jumping access</li>
+                            <li>✓ Personal training sessions</li>
+                            <li>✓ Coffee shop discounts</li>
+                            <li>✓ Special shopping vouchers</li>
+                            <li>✓ Priority booking</li>
+                            <li>✓ Member-only events</li>
+                        </ul>
+                        <a href="booking.html" class="btn" style="margin-top: var(--spacing-md); background: white; color: var(--color-secondary);">Get Started</a>
+                    </article>
+
+                    <!-- Annual Plan -->
+                    <article class="pricing-card">
+                        <i class="icon ion-md-trophy" style="font-size: 5rem; color: var(--color-accent); margin-bottom: var(--spacing-md);"></i>
+                        <h2>Annual Member</h2>
+                        <div class="price">
+                            $1,800<span>/year</span>
+                        </div>
+                        <p style="margin: var(--spacing-md) 0; color: var(--color-accent); font-weight: 700;">Save $600 annually!</p>
+                        <ul>
+                            <li>✓ Everything in Monthly</li>
+                            <li>✓ 25% discount (2 months free)</li>
+                            <li>✓ Unlimited extreme activities</li>
+                            <li>✓ VIP event access</li>
+                            <li>✓ Bring a friend once/month</li>
+                            <li>✓ Exclusive merchandise</li>
+                            <li>✓ Premium coffee shop perks</li>
+                            <li>✓ Birthday adventure gift</li>
+                        </ul>
+                        <a href="booking.html" class="btn" style="margin-top: var(--spacing-md);">Join Annual Plan</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Section -->
+        <section class="section" style="background: var(--color-bg-light);">
+            <div class="container">
+                <div class="title-heading">
+                    <h3>Member Benefits</h3>
+                    <h2>What You Get</h2>
+                    <p>All memberships include these amazing benefits</p>
+                </div>
+
+                <div class="adventure-grid" style="margin-top: var(--spacing-lg);">
+                    <article class="adventure-grid-item">
+                        <i class="icon ion-md-checkmark-circle" style="font-size: 4rem; color: var(--color-accent); margin-bottom: var(--spacing-sm);"></i>
+                        <h3 style="font-size: 2rem; margin-bottom: var(--spacing-sm); font-weight: 700;">Flexible Scheduling</h3>
+                        <p>
+                            Book activities at your convenience with our easy online scheduling system. Change or cancel bookings with 24-hour notice.
+                        </p>
+                    </article>
+
+                    <article class="adventure-grid-item">
+                        <i class="icon ion-md-people" style="font-size: 4rem; color: var(--color-accent); margin-bottom: var(--spacing-sm);"></i>
+                        <h3 style="font-size: 2rem; margin-bottom: var(--spacing-sm); font-weight: 700;">Community Access</h3>
+                        <p>
+                            Join a vibrant community of adventure seekers. Make new friends, join group activities, and participate in member events.
+                        </p>
+                    </article>
+
+                    <article class="adventure-grid-item">
+                        <i class="icon ion-md-ribbon" style="font-size: 4rem; color: var(--color-accent); margin-bottom: var(--spacing-sm);"></i>
+                        <h3 style="font-size: 2rem; margin-bottom: var(--spacing-sm); font-weight: 700;">Partner Discounts</h3>
+                        <p>
+                            Get exclusive discounts at our partner coffee shops, sports equipment stores, and wellness centers throughout the area.
+                        </p>
+                    </article>
+
+                    <article class="adventure-grid-item">
+                        <i class="icon ion-md-medkit" style="font-size: 4rem; color: var(--color-accent); margin-bottom: var(--spacing-sm);"></i>
+                        <h3 style="font-size: 2rem; margin-bottom: var(--spacing-sm); font-weight: 700;">Safety First</h3>
+                        <p>
+                            All activities are led by certified instructors with comprehensive insurance coverage. Your safety is our top priority.
+                        </p>
+                    </article>
+                </div>
+
+                <div style="text-align: center; margin-top: var(--spacing-xl);">
+                    <h3 style="font-size: 2.4rem; margin-bottom: var(--spacing-md); color: var(--color-dark);">Ready to start your adventure?</h3>
+                    <a href="booking.html" class="btn">Book Your First Session!</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="section">
+            <div class="container">
+                <div class="title-heading">
+                    <h3>Questions</h3>
+                    <h2>Frequently Asked</h2>
+                    <p>Got questions? We have answers!</p>
+                </div>
+
+                <div style="max-width: 80rem; margin: var(--spacing-lg) auto;">
+                    <div style="margin-bottom: var(--spacing-md); padding: var(--spacing-md); background: white; border-radius: var(--border-radius); box-shadow: var(--shadow-sm);">
+                        <h4 style="font-size: 1.8rem; margin-bottom: var(--spacing-sm); color: var(--color-dark); font-weight: 700;">Can I cancel my membership anytime?</h4>
+                        <p style="font-size: 1.6rem; line-height: 1.6;">Yes! You can cancel your membership at any time with no penalties. Just give us 30 days notice.</p>
+                    </div>
+
+                    <div style="margin-bottom: var(--spacing-md); padding: var(--spacing-md); background: white; border-radius: var(--border-radius); box-shadow: var(--shadow-sm);">
+                        <h4 style="font-size: 1.8rem; margin-bottom: var(--spacing-sm); color: var(--color-dark); font-weight: 700;">Is the first month really free?</h4>
+                        <p style="font-size: 1.6rem; line-height: 1.6;">Absolutely! No credit card required for your first month trial. Experience all basic activities risk-free.</p>
+                    </div>
+
+                    <div style="margin-bottom: var(--spacing-md); padding: var(--spacing-md); background: white; border-radius: var(--border-radius); box-shadow: var(--shadow-sm);">
+                        <h4 style="font-size: 1.8rem; margin-bottom: var(--spacing-sm); color: var(--color-dark); font-weight: 700;">What equipment do I need?</h4>
+                        <p style="font-size: 1.6rem; line-height: 1.6;">We provide all necessary equipment for activities. Just bring comfortable clothing and a positive attitude!</p>
+                    </div>
+
+                    <div style="padding: var(--spacing-md); background: white; border-radius: var(--border-radius); box-shadow: var(--shadow-sm);">
+                        <h4 style="font-size: 1.8rem; margin-bottom: var(--spacing-sm); color: var(--color-dark); font-weight: 700;">Are there age restrictions?</h4>
+                        <p style="font-size: 1.6rem; line-height: 1.6;">Most activities are for ages 16+. Some extreme adventures require participants to be 18+. Youth programs available for ages 12-15.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="container">
+            <p>&copy; 2020 - 2025 Nature Tours. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="scripts.js"></script>
 </body>
 </html>

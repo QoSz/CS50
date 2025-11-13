@@ -1,59 +1,46 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Booking | BOOKING</title>
-    <!--Ion Icons-->
-    <link href="https://unpkg.com/ionicons@4.5.10-0/dist/css/ionicons.min.css" rel="stylesheet">
-    <!--Google Fonts-->
-    <link href="https://fonts.googleapis.com/css?family=Nunito&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Aldrich&display=swap" rel="stylesheet">
-    <!--Our own stylesheet-->
-    <link rel="stylesheet" href="styles.css">
-    <style>
-        .hero{
-    width: 100%;
-    height: 80vh;
-    background: linear-gradient(135deg, rgba(15, 216, 76, 0.9) 0%, rgba(72,56,149,0.8) 100%), url("images/header-bg3.jpg") center no-repeat fixed;
-    background-size: cover;
-    position: relative;
-}
+    <meta name="description" content="Book your adventure with Nature Tours. Contact us to start your fitness journey with exciting outdoor activities.">
+    <meta name="keywords" content="booking, contact, nature tours, fitness activities, outdoor adventures">
+    <title>Nature Tours | Booking - Contact Us</title>
 
-footer{
-    padding: 2.5rem 0;
-    background-color: #d7d4ed;
-    text-align: center;
-    color: rgba(0,0,0,.7);
-    position: relative;
-    bottom: -100px;
-}
-    </style>
+    <!-- Ion Icons -->
+    <link href="https://unpkg.com/ionicons@4.5.10-0/dist/css/ionicons.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700&family=Aldrich&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-    <header>
-
+    <!-- Header & Navigation -->
+    <header id="header">
         <div class="container">
-            <nav>
+            <nav role="navigation" aria-label="Main navigation">
                 <div class="nav-brand">
-                    <a href="index.html">
-                        <img src="images/logo.jpg" alt="" height="50">
+                    <a href="index.html" aria-label="Nature Tours Home">
+                        <span>NATURE TOURS</span>
                     </a>
                 </div>
 
-                <div class="menu-icons open">
-                    <i class="icon ion-md-menu"></i>
-                </div>
+                <button class="menu-icons open" aria-label="Open navigation menu" aria-expanded="false">
+                    <i class="icon ion-md-menu" aria-hidden="true"></i>
+                </button>
 
                 <ul class="nav-list">
-                    <div class="menu-icons close">
-                        <i class="icon ion-md-close"></i>
-                    </div>
+                    <button class="menu-icons close" aria-label="Close navigation menu">
+                        <i class="icon ion-md-close" aria-hidden="true"></i>
+                    </button>
+
                     <li class="nav-item">
-                        <a href="index.html" class="nav-link current">Home</a>
+                        <a href="index.html" class="nav-link">Home</a>
                     </li>
                     <li class="nav-item">
                         <a href="destination.html" class="nav-link">Destinations</a>
@@ -62,7 +49,7 @@ footer{
                         <a href="pricing.html" class="nav-link">Pricing</a>
                     </li>
                     <li class="nav-item">
-                        <a href="booking.html" class="nav-link">Booking</a>
+                        <a href="booking.html" class="nav-link current" aria-current="page">Booking</a>
                     </li>
                     <li class="nav-item">
                         <a href="aboutus.html" class="nav-link">About Us</a>
@@ -72,27 +59,156 @@ footer{
         </div>
     </header>
 
+    <!-- Main Content -->
     <main>
-        <section class="hero">
+        <!-- Hero Section -->
+        <section class="hero" aria-label="Booking section">
             <div class="container">
                 <div class="main-message">
-                    <h1>To book with us today</h1>
-                    <h2>contact us at:</h2>
+                    <h1>Book Your Adventure</h1>
+                    <h2>Let's Get Started!</h2>
                     <p>
-                        Call us: +254700036010 or Email: yashshah@gmail.com
+                        Fill out the form below or contact us directly at
+                        <a href="tel:+254700036010" style="color: var(--color-accent); font-weight: 700;">+254 700 036 010</a>
+                        or email
+                        <a href="mailto:yashshah@gmail.com" style="color: var(--color-accent); font-weight: 700;">yashshah@gmail.com</a>
                     </p>
-
                 </div>
             </div>
         </section>
 
-        </main>
+        <!-- Contact Form Section -->
+        <section class="section" aria-label="Contact form">
+            <div class="container">
+                <form id="bookingForm" class="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            required
+                            aria-required="true"
+                            placeholder="Enter your full name">
+                        <span class="form-error" id="nameError">Please enter your full name</span>
+                    </div>
 
-        <footer>
-            <p>&copy; 2020 Outdoors. All rights reserved.</p>
-        </footer>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            required
+                            aria-required="true"
+                            placeholder="your.email@example.com">
+                        <span class="form-error" id="emailError">Please enter a valid email address</span>
+                    </div>
 
-    
-    <script type="text/javascript" src="scripts.js"></script>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="+254 700 036 010">
+                        <span class="form-error" id="phoneError">Please enter a valid phone number</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="activity">Preferred Activity</label>
+                        <select id="activity" name="activity" style="width: 100%; padding: 1.2rem; border: 2px solid var(--color-bg-light); border-radius: var(--border-radius); font-family: inherit; font-size: var(--font-size-base);">
+                            <option value="">Select an activity</option>
+                            <option value="hiking">Hiking</option>
+                            <option value="stargazing">Star Gazing</option>
+                            <option value="sports">Sports</option>
+                            <option value="skydiving">Skydiving</option>
+                            <option value="ziplining">Ziplining</option>
+                            <option value="bungee">Bungee Jumping</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="date">Preferred Date</label>
+                        <input
+                            type="date"
+                            id="date"
+                            name="date"
+                            min="">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guests">Number of Guests</label>
+                        <input
+                            type="number"
+                            id="guests"
+                            name="guests"
+                            min="1"
+                            max="20"
+                            value="1"
+                            placeholder="1">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message / Special Requests</label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            placeholder="Tell us about any special requirements or questions you have..."
+                            rows="5"></textarea>
+                    </div>
+
+                    <div class="form-group" style="text-align: center;">
+                        <button type="submit" class="btn">Submit Booking Request</button>
+                    </div>
+
+                    <div id="formSuccess" style="display: none; text-align: center; padding: 2rem; background: #d4edda; color: #155724; border-radius: var(--border-radius); margin-top: 2rem;">
+                        <p style="margin: 0; font-size: 1.8rem; font-weight: 600;">Thank you! Your booking request has been received.</p>
+                        <p style="margin: 1rem 0 0; font-size: 1.4rem;">We'll contact you within 24 hours.</p>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Contact Info Section -->
+        <section class="section" style="background: var(--color-bg-light); text-align: center;">
+            <div class="container">
+                <div class="title-heading">
+                    <h3>Get In Touch</h3>
+                    <h2>Contact Information</h2>
+                </div>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr)); gap: var(--spacing-lg); margin-top: var(--spacing-lg);">
+                    <div style="padding: var(--spacing-md); background: white; border-radius: var(--border-radius); box-shadow: var(--shadow-sm);">
+                        <i class="icon ion-md-call" style="font-size: 4rem; color: var(--color-accent);"></i>
+                        <h3 style="margin: var(--spacing-sm) 0; font-size: 2rem;">Phone</h3>
+                        <p><a href="tel:+254700036010" style="color: var(--color-text);">+254 700 036 010</a></p>
+                    </div>
+
+                    <div style="padding: var(--spacing-md); background: white; border-radius: var(--border-radius); box-shadow: var(--shadow-sm);">
+                        <i class="icon ion-md-mail" style="font-size: 4rem; color: var(--color-accent);"></i>
+                        <h3 style="margin: var(--spacing-sm) 0; font-size: 2rem;">Email</h3>
+                        <p><a href="mailto:yashshah@gmail.com" style="color: var(--color-text);">yashshah@gmail.com</a></p>
+                    </div>
+
+                    <div style="padding: var(--spacing-md); background: white; border-radius: var(--border-radius); box-shadow: var(--shadow-sm);">
+                        <i class="icon ion-md-pin" style="font-size: 4rem; color: var(--color-accent);"></i>
+                        <h3 style="margin: var(--spacing-sm) 0; font-size: 2rem;">Location</h3>
+                        <p style="color: var(--color-text);">51 Harry Potter House<br>1st Street, US100</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="container">
+            <p>&copy; 2020 - 2025 Nature Tours. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="scripts.js"></script>
 </body>
 </html>

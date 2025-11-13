@@ -1,62 +1,49 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Destination | DESTINATIONS</title>
-    <!--Ion Icons-->
-    <link href="https://unpkg.com/ionicons@4.5.10-0/dist/css/ionicons.min.css" rel="stylesheet">
-    <!--Google Fonts-->
-    <link href="https://fonts.googleapis.com/css?family=Nunito&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Aldrich&display=swap" rel="stylesheet">
-    <!--Our own stylesheet-->
-    <link rel="stylesheet" href="styles.css">
-    <style>
-        .hero{
-    width: 100%;
-    height: 80vh;
-    background: linear-gradient(135deg, rgba(15, 216, 76, 0.9) 0%, rgba(72,56,149,0.8) 100%), url("images/header-bg1.jpg") center no-repeat fixed;
-    background-size: cover;
-    position: relative;
-}
+    <meta name="description" content="Find Nature Tours location and visit us for exciting outdoor fitness activities and adventures.">
+    <meta name="keywords" content="location, destination, nature tours, visit, address">
+    <title>Nature Tours | Destination - Our Location</title>
 
-footer{
-    padding: 2.5rem 0;
-    background-color: #d7d4ed;
-    text-align: center;
-    color: rgba(0,0,0,.7);
-    position: relative;
-    bottom: -100px;
-}
-    </style>
+    <!-- Ion Icons -->
+    <link href="https://unpkg.com/ionicons@4.5.10-0/dist/css/ionicons.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700&family=Aldrich&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-    <header>
-
+    <!-- Header & Navigation -->
+    <header id="header">
         <div class="container">
-            <nav>
+            <nav role="navigation" aria-label="Main navigation">
                 <div class="nav-brand">
-                    <a href="index.html">
-                        <img src="images/logo.jpg" alt="" height="50">
+                    <a href="index.html" aria-label="Nature Tours Home">
+                        <span>NATURE TOURS</span>
                     </a>
                 </div>
 
-                <div class="menu-icons open">
-                    <i class="icon ion-md-menu"></i>
-                </div>
+                <button class="menu-icons open" aria-label="Open navigation menu" aria-expanded="false">
+                    <i class="icon ion-md-menu" aria-hidden="true"></i>
+                </button>
 
                 <ul class="nav-list">
-                    <div class="menu-icons close">
-                        <i class="icon ion-md-close"></i>
-                    </div>
+                    <button class="menu-icons close" aria-label="Close navigation menu">
+                        <i class="icon ion-md-close" aria-hidden="true"></i>
+                    </button>
+
                     <li class="nav-item">
-                        <a href="index.html" class="nav-link current">Home</a>
+                        <a href="index.html" class="nav-link">Home</a>
                     </li>
                     <li class="nav-item">
-                        <a href="destination.html" class="nav-link">Destinations</a>
+                        <a href="destination.html" class="nav-link current" aria-current="page">Destinations</a>
                     </li>
                     <li class="nav-item">
                         <a href="pricing.html" class="nav-link">Pricing</a>
@@ -72,27 +59,128 @@ footer{
         </div>
     </header>
 
+    <!-- Main Content -->
     <main>
-        <section class="hero">
+        <!-- Hero Section -->
+        <section class="hero" aria-label="Location section">
             <div class="container">
                 <div class="main-message">
-                    <h3>We</h3>
-                    <h1>Are located at</h1>
+                    <h3>We Are</h3>
+                    <h1>Located At</h1>
                     <p>
-                        51 Harry potter house, 1st street, us100
+                        Visit us at our facility and start your fitness journey today!
                     </p>
-
                 </div>
             </div>
         </section>
 
-        </main>
+        <!-- Location Details Section -->
+        <section class="section" aria-label="Location details">
+            <div class="container">
+                <div class="title-heading">
+                    <h3>Find Us</h3>
+                    <h2>Our Location</h2>
+                    <p>Come visit us and experience the adventure firsthand</p>
+                </div>
 
-        <footer>
-            <p>&copy; 2020 Outdoors. All rights reserved.</p>
-        </footer>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 35rem), 1fr)); gap: var(--spacing-lg); margin-top: var(--spacing-lg);">
+                    <!-- Address Card -->
+                    <article style="padding: var(--spacing-lg); background: white; border-radius: var(--border-radius); box-shadow: var(--shadow-md); text-align: center;">
+                        <i class="icon ion-md-pin" style="font-size: 6rem; color: var(--color-accent);"></i>
+                        <h3 style="font-family: var(--font-heading); font-size: 2.4rem; margin: var(--spacing-md) 0;">Address</h3>
+                        <p style="font-size: 1.8rem; line-height: 1.8;">
+                            51 Harry Potter House<br>
+                            1st Street<br>
+                            US100
+                        </p>
+                    </article>
 
-    
-    <script type="text/javascript" src="scripts.js"></script>
+                    <!-- Hours Card -->
+                    <article style="padding: var(--spacing-lg); background: white; border-radius: var(--border-radius); box-shadow: var(--shadow-md); text-align: center;">
+                        <i class="icon ion-md-time" style="font-size: 6rem; color: var(--color-accent);"></i>
+                        <h3 style="font-family: var(--font-heading); font-size: 2.4rem; margin: var(--spacing-md) 0;">Operating Hours</h3>
+                        <p style="font-size: 1.8rem; line-height: 1.8;">
+                            Monday - Friday: 6:00 AM - 8:00 PM<br>
+                            Saturday - Sunday: 7:00 AM - 6:00 PM<br>
+                            <em style="font-size: 1.4rem; color: var(--color-accent);">Adventure activities by appointment</em>
+                        </p>
+                    </article>
+
+                    <!-- Contact Card -->
+                    <article style="padding: var(--spacing-lg); background: white; border-radius: var(--border-radius); box-shadow: var(--shadow-md); text-align: center;">
+                        <i class="icon ion-md-call" style="font-size: 6rem; color: var(--color-accent);"></i>
+                        <h3 style="font-family: var(--font-heading); font-size: 2.4rem; margin: var(--spacing-md) 0;">Contact</h3>
+                        <p style="font-size: 1.8rem; line-height: 1.8;">
+                            <a href="tel:+254700036010" style="color: var(--color-text); display: block; margin-bottom: 1rem;">+254 700 036 010</a>
+                            <a href="mailto:yashshah@gmail.com" style="color: var(--color-text);">yashshah@gmail.com</a>
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Activities at This Location -->
+        <section class="section" style="background: var(--color-bg-light);">
+            <div class="container">
+                <div class="title-heading">
+                    <h3>What We Offer</h3>
+                    <h2>Activities At Our Location</h2>
+                    <p>Experience a variety of exciting outdoor activities</p>
+                </div>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr)); gap: var(--spacing-md); margin-top: var(--spacing-lg);">
+                    <div style="padding: var(--spacing-md); background: white; border-radius: var(--border-radius); box-shadow: var(--shadow-sm); border-left: 4px solid var(--color-accent);">
+                        <i class="icon ion-md-compass" style="font-size: 3.5rem; color: var(--color-accent);"></i>
+                        <h4 style="font-size: 1.8rem; margin: var(--spacing-sm) 0; font-weight: 700;">Hiking Trails</h4>
+                        <p style="font-size: 1.5rem; line-height: 1.6;">Explore scenic nature trails near our location</p>
+                    </div>
+
+                    <div style="padding: var(--spacing-md); background: white; border-radius: var(--border-radius); box-shadow: var(--shadow-sm); border-left: 4px solid var(--color-accent);">
+                        <i class="icon ion-md-star" style="font-size: 3.5rem; color: var(--color-accent);"></i>
+                        <h4 style="font-size: 1.8rem; margin: var(--spacing-sm) 0; font-weight: 700;">Star Gazing</h4>
+                        <p style="font-size: 1.5rem; line-height: 1.6;">Evening bonfire sessions under the stars</p>
+                    </div>
+
+                    <div style="padding: var(--spacing-md); background: white; border-radius: var(--border-radius); box-shadow: var(--shadow-sm); border-left: 4px solid var(--color-accent);">
+                        <i class="icon ion-md-football" style="font-size: 3.5rem; color: var(--color-accent);"></i>
+                        <h4 style="font-size: 1.8rem; margin: var(--spacing-sm) 0; font-weight: 700;">Sports Facilities</h4>
+                        <p style="font-size: 1.5rem; line-height: 1.6;">Football, basketball courts, and swimming pool</p>
+                    </div>
+
+                    <div style="padding: var(--spacing-md); background: white; border-radius: var(--border-radius); box-shadow: var(--shadow-sm); border-left: 4px solid var(--color-accent);">
+                        <i class="icon ion-md-airplane" style="font-size: 3.5rem; color: var(--color-accent);"></i>
+                        <h4 style="font-size: 1.8rem; margin: var(--spacing-sm) 0; font-weight: 700;">Extreme Adventures</h4>
+                        <p style="font-size: 1.5rem; line-height: 1.6;">Skydiving, ziplining, and bungee jumping</p>
+                    </div>
+
+                    <div style="padding: var(--spacing-md); background: white; border-radius: var(--border-radius); box-shadow: var(--shadow-sm); border-left: 4px solid var(--color-accent);">
+                        <i class="icon ion-md-fitness" style="font-size: 3.5rem; color: var(--color-accent);"></i>
+                        <h4 style="font-size: 1.8rem; margin: var(--spacing-sm) 0; font-weight: 700;">Fitness Training</h4>
+                        <p style="font-size: 1.5rem; line-height: 1.6;">Personal training and group fitness classes</p>
+                    </div>
+
+                    <div style="padding: var(--spacing-md); background: white; border-radius: var(--border-radius); box-shadow: var(--shadow-sm); border-left: 4px solid var(--color-accent);">
+                        <i class="icon ion-md-cafe" style="font-size: 3.5rem; color: var(--color-accent);"></i>
+                        <h4 style="font-size: 1.8rem; margin: var(--spacing-sm) 0; font-weight: 700;">Coffee Shop</h4>
+                        <p style="font-size: 1.5rem; line-height: 1.6;">Refreshments and healthy snacks available</p>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: var(--spacing-lg);">
+                    <a href="booking.html" class="btn">Visit Us Today!</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="container">
+            <p>&copy; 2020 - 2025 Nature Tours. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="scripts.js"></script>
 </body>
 </html>
