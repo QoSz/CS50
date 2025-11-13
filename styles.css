@@ -19,8 +19,8 @@
     --spacing-xs: 0.5rem;
     --spacing-sm: 1rem;
     --spacing-md: 2rem;
-    --spacing-lg: 5rem;
-    --spacing-xl: 10rem;
+    --spacing-lg: 3.5rem;
+    --spacing-xl: 6rem;
 
     /* Typography */
     --font-primary: 'Nunito', sans-serif;
@@ -106,7 +106,7 @@ button {
 }
 
 .section {
-    padding: var(--spacing-lg) 0;
+    padding: var(--spacing-md) 0;
 }
 
 /* ===================================
@@ -254,7 +254,7 @@ nav {
     background: linear-gradient(135deg, rgba(15, 216, 76, 0.85) 0%, rgba(72, 56, 149, 0.85) 100%),
                 url("images/header-bg.jpg") center/cover no-repeat fixed;
     position: relative;
-    padding: var(--spacing-xl) 0;
+    padding: var(--spacing-lg) 0;
 }
 
 .hero::before {
@@ -342,13 +342,13 @@ nav {
    =================================== */
 
 .experience-outdoors {
-    padding: var(--spacing-xl) 0;
+    padding: var(--spacing-lg) 0;
     background: var(--color-light);
 }
 
 .title-heading {
     text-align: center;
-    margin-bottom: var(--spacing-xl);
+    margin-bottom: var(--spacing-lg);
 }
 
 .title-heading h3 {
@@ -386,7 +386,7 @@ nav {
 
 .activities-grid-item {
     min-height: 45rem;
-    padding: var(--spacing-lg);
+    padding: var(--spacing-md);
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
@@ -435,7 +435,7 @@ nav {
 .activities-grid-item i {
     font-size: 5rem;
     color: var(--color-accent);
-    margin-bottom: var(--spacing-md);
+    margin-bottom: var(--spacing-sm);
 }
 
 .activities-grid-item h1 {
@@ -462,7 +462,7 @@ nav {
     background: linear-gradient(135deg, rgba(15, 216, 76, 0.85) 0%, rgba(72, 56, 149, 0.85) 100%),
                 url("images/testimonials-bg.jpg") center/cover no-repeat fixed;
     position: relative;
-    padding: var(--spacing-xl) 0;
+    padding: var(--spacing-lg) 0;
 }
 
 .testimonials::before {
@@ -484,7 +484,7 @@ nav {
 
 .testimonial-text-box {
     position: relative;
-    margin-bottom: var(--spacing-lg);
+    margin-bottom: var(--spacing-md);
 }
 
 .testimonial-text-box p {
@@ -532,19 +532,19 @@ nav {
    =================================== */
 
 .begin-adventure {
-    padding: var(--spacing-xl) 0;
+    padding: var(--spacing-lg) 0;
     text-align: center;
 }
 
 .adventure-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 35rem), 1fr));
-    gap: var(--spacing-lg);
-    margin-bottom: var(--spacing-lg);
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-md);
 }
 
 .adventure-grid-item {
-    padding: var(--spacing-lg);
+    padding: var(--spacing-md);
     background: linear-gradient(135deg, rgba(15, 216, 76, 0.1), rgba(72, 56, 149, 0.1));
     border-radius: var(--border-radius);
     border-left: 4px solid var(--color-accent);
@@ -569,12 +569,12 @@ nav {
 .pricing-cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 30rem), 1fr));
-    gap: var(--spacing-lg);
-    margin-top: var(--spacing-lg);
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-md);
 }
 
 .pricing-card {
-    padding: var(--spacing-lg);
+    padding: var(--spacing-md);
     background: white;
     border-radius: var(--border-radius);
     box-shadow: var(--shadow-md);
@@ -627,8 +627,8 @@ nav {
 
 .contact-form {
     max-width: 60rem;
-    margin: var(--spacing-lg) auto;
-    padding: var(--spacing-lg);
+    margin: var(--spacing-md) auto;
+    padding: var(--spacing-md);
     background: white;
     border-radius: var(--border-radius);
     box-shadow: var(--shadow-md);
@@ -683,7 +683,7 @@ nav {
    =================================== */
 
 footer {
-    padding: var(--spacing-lg) 0;
+    padding: var(--spacing-md) 0;
     background: var(--color-bg-light);
     text-align: center;
     color: var(--color-text);
